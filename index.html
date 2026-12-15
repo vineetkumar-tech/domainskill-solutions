@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Domainskill Solutions provides IT support, networking, computer hardware and software services, CCTV and AMC support across Bihar.">
+<title>Domainskill Solutions | All-in-One Technical Services</title>
+<style>
+:root{--navy:#0b1730;--navy2:#122747;--blue:#1769aa;--cyan:#48c4d8;--orange:#ff9d42;--ink:#17243a;--muted:#66758b;--bg:#f4f7fb;--white:#fff;--line:#e3eaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(11,23,48,.97);color:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px;font-size:19px}.brand span{color:var(--cyan)}nav{display:flex;gap:23px;font-size:14px;color:#dbe7f5}nav a:hover{color:var(--cyan)}
+.hero{background:radial-gradient(circle at 80% 20%,#1b5278 0,transparent 34%),linear-gradient(125deg,var(--navy),#102b4c 70%,#123c5a);color:#fff;padding:86px 0 78px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:42px}.eyebrow{color:var(--cyan);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.8px}.hero p{font-size:18px;color:#d2dfef;max-width:640px}.accent{color:var(--orange)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;font-weight:700;font-size:14px}.primary{background:var(--orange);color:#17243a}.outline{border:1px solid #91a8c1;color:#fff}.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.17);border-radius:18px;padding:28px;backdrop-filter:blur(6px)}.hero-card .big{font-size:46px;font-weight:800;color:var(--cyan)}.hero-card h3{margin:2px 0 8px}.hero-card p{font-size:14px;margin:0;color:#d2dfef}
+section{padding:74px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.kicker{color:var(--blue);font-weight:800;letter-spacing:1.7px;text-transform:uppercase;font-size:12px}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 8px 24px rgba(16,39,71,.04)}.icon{width:43px;height:43px;border-radius:11px;background:#e9f5fb;color:var(--blue);display:grid;place-items:center;font-size:21px;margin-bottom:14px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about h2{font-size:38px;line-height:1.15;margin:10px 0 16px}.about p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.tick{font-weight:700;font-size:14px}.tick:before{content:"✓";color:#159a79;font-weight:900;margin-right:9px}
+.profile{background:linear-gradient(145deg,#0b1730,#153858);color:#fff;border-radius:18px;padding:30px}.profile .initial{height:66px;width:66px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),#2479bd);font-size:23px;font-weight:900;color:#08203a}.profile h3{font-size:25px;margin:16px 0 2px}.profile .role{color:var(--cyan);font-weight:700}.profile p{color:#d0ddeb;font-size:14px}.profile small{color:#a9bdd3}
+.clients{background:#eef3f8}.client-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.client{background:#fff;padding:23px;border-radius:12px;text-align:center;border:1px solid var(--line);font-weight:800}.client small{display:block;font-weight:400;color:var(--muted);margin-top:5px}
+.coverage{text-align:center;background:#fff}.coverage .pill{display:inline-block;border:1px solid #d8e5ef;background:#f4f9fc;border-radius:30px;padding:9px 16px;margin:6px;color:#24435f;font-weight:700;font-size:14px}
+.contact{background:var(--navy);color:#fff}.contact .section-head p{color:#c2d1e2}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-box{border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:24px;background:rgba(255,255,255,.05)}.contact-box h3{margin-top:0}.contact-box p{color:#d0ddeb}.contact-link{display:block;padding:9px 0;color:#fff;font-weight:700}
+footer{background:#071020;color:#aebdd0;padding:22px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;background:#19b85b;color:white;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:0 8px 24px #0003;z-index:4}
+@media(max-width:760px){nav{display:none}.hero{padding:62px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:420px}.cards{grid-template-columns:1fr 1fr}.client-row{grid-template-columns:1fr}.about h2{font-size:31px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.ticks{grid-template-columns:1fr}.hero p{font-size:16px}.wrap{width:90%}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">DOMAINSKILL <span>SOLUTIONS</span></a>
+  <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">All-in-One Technical Services · Across Bihar</div>
+    <h1>Reliable IT Support.<br><span class="accent">Practical Solutions.</span></h1>
+    <p>IT infrastructure, networking, computer support and technology services for offices, institutions, businesses and individual users.</p>
+    <div class="actions"><a class="btn primary" href="https://wa.me/917079806710?text=Hello%20Domainskill%20Solutions%2C%20I%20need%20technical%20support.">Contact on WhatsApp</a><a class="btn outline" href="#services">Explore Services</a></div>
+  </div>
+  <div class="hero-card"><div class="big">IT</div><h3>Support that keeps work moving</h3><p>From desktop troubleshooting to LAN infrastructure and ongoing technical support, get practical help for everyday IT requirements.</p></div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="section-head"><div class="kicker">What we do</div><h2>Technical Services</h2><p>Support for day-to-day computer, network and office technology requirements.</p></div>
+<div class="cards">
+  <article class="card"><div class="icon">⌘</div><h3>IT Infrastructure & LAN</h3><p>LAN setup, router and switch connectivity, cabling, RJ45 termination and basic network troubleshooting.</p></article>
+  <article class="card"><div class="icon">▣</div><h3>Desktop & Hardware Support</h3><p>PC diagnosis, hardware troubleshooting, upgrades, system setup and performance support.</p></article>
+  <article class="card"><div class="icon">⚙</div><h3>Software & OS Installation</h3><p>Windows installation, drivers, essential applications, updates and software configuration.</p></article>
+  <article class="card"><div class="icon">▤</div><h3>Printer & Office Support</h3><p>Printer installation, connectivity, common printing issues and office IT assistance.</p></article>
+  <article class="card"><div class="icon">⌁</div><h3>Domain & User Support</h3><p>Windows domain-joining assistance, user-side configuration and basic Active Directory support.</p></article>
+  <article class="card"><div class="icon">◉</div><h3>CCTV & AMC Support</h3><p>Basic CCTV support coordination and planned maintenance support for computers and office IT setups.</p></article>
+</div></div></section>
+
+<section class="about" id="about"><div class="wrap about-grid">
+  <div><div class="kicker">About the business</div><h2>One point of contact for everyday IT needs.</h2>
+    <p><strong>Domainskill Solutions</strong> is positioned to provide practical technical services for offices, schools, colleges, institutions, businesses and individual customers.</p>
+    <p>Our focus is dependable support, clear communication and solutions suited to the customer's actual setup.</p>
+    <div class="ticks"><div class="tick">Office & business IT</div><div class="tick">School & computer labs</div><div class="tick">Networking support</div><div class="tick">On-call assistance</div></div>
+  </div>
+  <div class="profile"><div class="initial">VK</div><h3>Vineet Kumar</h3><div class="role">Technical Support Engineer</div>
+    <p>IT infrastructure, networking, desktop support and banking IT support experience, with practical exposure to institutional and office environments.</p>
+    <small>Based in Gaya, Bihar · Serving across Bihar</small>
+  </div>
+</div></section>
+
+<section class="clients" id="experience"><div class="wrap"><div class="section-head"><div class="kicker">Professional exposure</div><h2>Services & Work Environments</h2><p>Selected organizations and environments associated with professional IT support experience.</p></div>
+<div class="client-row">
+  <div class="client">Bank of Baroda<small>Banking IT Support · Gaya Region</small></div>
+  <div class="client">IHM Bodhgaya<small>IT Support · Computer Lab</small></div>
+  <div class="client">Sudha Dairy<small>Office IT Support Environment</small></div>
+</div></div></section>
+
+<section class="coverage"><div class="wrap"><div class="kicker">Service area</div><h2>Based in Gaya. Service coverage across Bihar.</h2><p style="color:#66758b">Contact us to discuss availability for your location and type of technical requirement.</p><div><span class="pill">Gaya</span><span class="pill">Bodhgaya</span><span class="pill">Patna</span><span class="pill">Across Bihar</span></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Get in touch</div><h2>Need technical support?</h2><p>Share your requirement. We'll discuss the issue and suitable support.</p></div>
+<div class="contact-grid">
+  <div class="contact-box"><h3>Domainskill Solutions</h3><p>All-in-One Technical Services<br>Across Bihar</p>
+    <a class="contact-link" href="tel:+917079806710">☎ +91 70798 06710</a>
+    <a class="contact-link" href="mailto:Vineet.techsupport@gmail.com">✉ Vineet.techsupport@gmail.com</a>
+    <div class="contact-link">⌖ Gaya, Bihar, India</div>
+  </div>
+  <div class="contact-box"><h3>Tell us what you need</h3><p>For computer repair, networking, installation, office IT support or AMC enquiries, contact directly on WhatsApp.</p>
+    <a class="btn primary" href="https://wa.me/917079806710?text=Hello%2C%20I%20want%20to%20enquire%20about%20IT%20services.">Start a WhatsApp Chat</a>
+  </div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> Domainskill Solutions. All rights reserved.</span><span>Technical Professional: Vineet Kumar · Gaya, Bihar</span></div></footer>
+<a class="float" href="https://wa.me/917079806710?text=Hello%20Domainskill%20Solutions">WhatsApp</a>
+</body></html>
